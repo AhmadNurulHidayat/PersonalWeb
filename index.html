@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Hdyt - Personal Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Ahmad <span>Hdyt</span></h1>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="mode-toggle">🌙 Dark Mode</button>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Welcome to My Website</h2>
+      <p>Pelajar SMK Jurusan Sistem Informasi Jaringan dan Aplikasi | Minat di IT Support & Jaringan</p>
+    </div>
+  </section>
+
+  <section id="about" class="content">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        Saya Ahmad Hdyt, pelajar SMK lulusan tahun 2027 jurusan <strong>Sistem Informasi Jaringan dan Aplikasi</strong>. Saya memiliki minat besar dalam bidang jaringan, terutama <strong>IT Support.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="content">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul>
+        <li>Programming (HTML, CSS, JAVASCRIPT)</li>
+        <li>Networking (Crimping, Splacing, Basic MikroTik)</li>
+        <li>IoT (Internet of Things)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="content">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3>Alat Pendeteksi Kebocoran Gas</h3>
+        <p>Project IoT untuk mendeteksi kebocoran gas menggunakan notifikasi telegram.</p>
+        <a href="Project1.pdf" target="_blank" class="btn">Lihat Selengkapnya ></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="content">
+    <div class="container">
+      <h2>Contact</h2>
+      <p><i class="fa-solid fa-envelope"></i> Email: ahmadmaadz9@gmail.com</p>
+      <p><i class="fa-brands fa-instagram"></i> Instagram: @ahmdnhdyt</p>
+      <p><i class="fa-brands fa-linkedin"></i> LinkedIn: Ahmad hdyt</p>
+      <p><i class="fa-solid fa-phone"></i> Telepon: 089632323320</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ahmad Hdyt. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="mailto:ahmadmaadz9@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.instagram.com/ahmadn.hdyt?igsh=MTVqZDBwemx5MWVqbw==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="tel:089632323320"><i class="fa-solid fa-phone"></i></a>
+    </div>
+  </footer>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById("nav-menu");
+    menu.classList.toggle("active");
+  }
+
+  const toggleBtn = document.getElementById("mode-toggle");
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    if (document.body.classList.contains("dark-mode")) {
+      toggleBtn.textContent = "☀️ Light Mode";
+    } else {
+      toggleBtn.textContent = "🌙 Dark Mode";
+    }
+  });
+</script>
+</body>
+</html>

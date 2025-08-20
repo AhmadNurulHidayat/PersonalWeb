@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+span {
+  color: orange;
+}
+
+
+body.dark-mode {
+  background: #121212;
+  color: #fff;
+}
+
+header {
+  background-color: #970747;
+  color: #fff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+#mode-toggle {
+  margin-left: 15px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+  color: #970747;
+  font-weight: bold;
+}
+
+body.dark-mode #mode-toggle {
+  background: #333;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #FFCC00;
+}
+
+.hero {
+  background: url("assets/images/bc.jpeg") no-repeat center;
+  background-size: cover;
+  padding: 70px 0;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+}
+
+.content {
+  padding: 60px 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #970747;
+}
+
+body.dark-mode h2 {
+  color: #FFCC00;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+.project-card {
+  background-color: #F1F5F9;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 5px solid #FFCC00;
+  border-radius: 8px;
+}
+
+body.dark-mode .project-card {
+  background-color: #1E1E1E;
+  border-left: 5px solid #FFCC00;
+}
+
+footer {
+  background-color: #970747;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
+
+footer .social-icons {
+  margin-top: 10px;
+}
+
+footer .social-icons a {
+  color: #fff;
+  margin: 0 8px;
+  font-size: 20px;
+}
+
+footer .social-icons a:hover {
+  color: #FFCC00;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background-color: #fff;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    display: none;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* Tombol PDF */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #970747;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #F97316;
+}
